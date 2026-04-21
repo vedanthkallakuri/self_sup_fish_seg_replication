@@ -5,5 +5,21 @@ test
 train_samples
 environment.yml
 predicted_coco_annotations.json
+<<<<<<< HEAD
 datasets
 Combined
+=======
+Combined
+experimentation
+instance_augmentation
+mmdetection
+datasets/__pycache__
+datasets/Combined
+datasets/DeepFish
+datasets/Seagrass
+datasets/YoutubeVos
+datasets/Experiment
+pseudo_label/__pycache__
+pseudo_label/coco_utils.py
+
+>>>>>>> Vedanth
