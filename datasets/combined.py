@@ -5,6 +5,7 @@ from PIL import Image
 from torchvision import transforms
 from torch.utils.data import Dataset
 
+
 class CombinedDataset(Dataset):
     
     def __init__(self, root, split="train", pseudolabels=False, bg_skip=3, bg_frames=10):

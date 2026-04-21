@@ -5,6 +5,7 @@ import shutil
 
 datasets = ["deepfish", "seagrass", "youtube-vos"]
 
+
 dataset = datasets[2]
 
 pattern_deepfish = re.compile(r"^(.+)_f0*\d+\.(jpg|png)$")

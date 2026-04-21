@@ -1,6 +1,7 @@
 import os
 import re
 import shutil
+ 
 
 # Input and output directories
 input_dir = 'datasets/Combined/test/masks'

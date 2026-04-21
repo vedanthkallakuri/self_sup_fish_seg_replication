@@ -14,6 +14,7 @@ if root not in sys.path:
     sys.path.append(root)
 from pseudo_label.generate_pseudolabels_utils import overlay_mask_on_image
 
+
 RGB_IMG_DIR = "datasets/Combined/test/images/yvos"
 MASK_DIR = "datasets/Combined/test/masks/yvos"
 OUTPUT_DIR = "mask_debug_vis"
