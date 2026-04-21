@@ -13,5 +13,5 @@ datasets/__pycache__
 datasets/Combined
 datasets/DeepFish
 datasets/Seagrass
-datasets/YoutubeVOS
+datasets/YoutubeVos
 
