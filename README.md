@@ -1,0 +1,1 @@
+This project is an implementation of the unsupervised fish segmentation pipeline by Saleh, et al. The paper details the workings of the pipeline, but doesn't have any published code. I implemented the pipeline to use a basline model for future weak/unsupervised fish explorations.
