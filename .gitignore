@@ -16,4 +16,5 @@ datasets/Seagrass
 datasets/YoutubeVos
 datasets/Experiment
 pseudo_label/__pycache__
+pseudo_label/coco_utils.py
 
