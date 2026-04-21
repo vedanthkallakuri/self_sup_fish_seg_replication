@@ -1,1 +1,2 @@
-This project is an implementation of the unsupervised fish segmentation pipeline by Saleh, et al. The paper details the workings of the pipeline, but doesn't have any published code. I implemented the pipeline to use a basline model for future weak/unsupervised fish explorations.
+This project is an implementation of (https://arxiv.org/abs/2208.10662) [_How to Track and Segment Fish without Human Annotations: A Self-Supervised Deep Learning Approach
+_] by Saleh, et al. The original paper details the workings of the pipeline, but doesn't have any published code. I implemented the pipeline to use a basline model for future weak/unsupervised fish explorations, and obtained COCO AP/AR results close to the paper's reported results.
